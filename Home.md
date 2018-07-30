@@ -8,7 +8,7 @@ A new user can create his own account and keep track of all the scoring he has d
 
 XAMPP is the software that is used for this project. To run this application,
 
-Install XAMPP server
-Copy all the .html, .php files and Images folder into C:\xampp\htdocs\scorer
-In XAMPP control, start Apache web server and MySQL server
-Open a web browser and type http://localhost:80/scorer in the address bar which should open the home page of the web application.
+1. Install XAMPP server
+2. Copy all the .html, .php files and Images folder into C:\xampp\htdocs\scorer
+3. In XAMPP control, start Apache web server and MySQL server
+4. Open a web browser and type http://localhost:80/scorer in the address bar which should open the home page of the web application.
